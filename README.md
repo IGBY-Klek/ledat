@@ -1,6 +1,6 @@
 # ledat
 
-连缘计划（Len'en Project）系列 **Le01–Le04** 的 `dat.led` 解包 / 重打包工具。
+连缘Project（Len'en Project）系列 **Le01–Le04** 的 `dat.led` 解包 / 重打包工具。
 
 游戏目录里的 `dat.led` 并不是东方 thdat 那种格式，而是 **DxLib 的 DXA v6 归档**（DxLib 3.16f），
 JynX 只是把扩展名改成了 `.led`。本工具内置该系列使用的 12 字节异或密钥，开箱即用。
